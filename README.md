@@ -43,7 +43,7 @@
 ## 🚀 Instalación Paso a Paso
 
 1. **Descargar el Plugin**:
-   - Descarga la última versión en archivo `.zip` desde la sección [Releases](../../releases).
+   - Descarga la última versión en archivo `.zip` desde [https://github.com/11carlosivan/wordpress-auto-news-ai-publisher/releases](https://github.com/11carlosivan/wordpress-auto-news-ai-publisher/releases).
 2. **Subir a WordPress**:
    - Ve a tu panel de administración de WordPress: `Plugins > Añadir nuevo > Subir plugin`.
    - Selecciona el archivo `.zip` y haz clic en **Instalar ahora**.
@@ -70,6 +70,16 @@
 ## 🧪 Prueba Manual Inmediata
 
 En la barra derecha de la pantalla de ajustes del plugin, encontrarás el botón **"Ejecutar Ahora Mismo"**. Haz clic en él para probar la extracción, reescritura e inserción de tu primera noticia en tiempo real.
+
+---
+
+## ☕ Apoya el Proyecto (Donaciones)
+
+Si este plugin te ha sido de utilidad y deseas apoyar su desarrollo continuo, mantenimiento y nuevas funciones, ¡puedes realizar una donación!
+
+- **PayPal**: [carlosivancastillo11@outlook.com](https://www.paypal.com/cgi-bin/webscr?cmd=_donations&business=carlosivancastillo11@outlook.com&currency_code=USD&item_name=Donacion+Plugin+WordPress+Auto+News+AI)
+
+[![PayPal](https://img.shields.io/badge/Donate-PayPal-00457C.svg?logo=paypal&logoColor=white)](https://www.paypal.com/cgi-bin/webscr?cmd=_donations&business=carlosivancastillo11@outlook.com&currency_code=USD&item_name=Donacion+Plugin+WordPress+Auto+News+AI)
 
 ---
 
